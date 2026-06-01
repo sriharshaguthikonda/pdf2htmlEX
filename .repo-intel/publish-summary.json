@@ -1,0 +1,18 @@
+﻿{
+    "schemaVersion":  "repo-map-artifact-branch/v1",
+    "repo":  "sriharshaguthikonda/pdf2htmlEX",
+    "generatedAt":  "2026-06-01T06:21:56.2306736Z",
+    "source":  "Repo_maps GitHub footprint publish runner",
+    "publishBranch":  "repo-intel-artifacts",
+    "mapCount":  1,
+    "totalBytes":  1666282,
+    "maps":  [
+                 {
+                     "name":  "master",
+                     "ref":  "refs/remotes/origin/master",
+                     "commit":  "6f85c88b1df66b1658bef6a8c478fd5e0ed684af",
+                     "path":  ".repo-intel/branches/remote-origin/master__6f85c88b1df6/repo-map-full.json",
+                     "bytes":  1662866
+                 }
+             ]
+}
